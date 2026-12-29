@@ -162,20 +162,12 @@ html:has(.studio) { background: #101112; color-scheme: dark; }
 }
 
 /* ATIS case study */
-.studio .atis-password-gate h1 {
-  font-size: clamp(2.25rem, 6vw, 4rem);
-  line-height: 1.05;
-  text-wrap: balance;
-}
-.studio .atis-password-gate .case-kicker,
 .studio .atis-study :is(.eyebrow, .case-kicker, dt) {
   color: var(--color-green);
   font: 500 .78rem/1.55 ui-monospace, monospace;
   letter-spacing: .065em;
   margin: 0 0 .8rem;
 }
-.studio .atis-password-controls input { border-radius: 8px 0 0 8px; }
-.studio .atis-password-controls button { border-radius: 0 8px 8px 0; }
 .studio .atis-study {
   --section-space: clamp(2.75rem, 5vw, 4.75rem);
   --rail: 23%;

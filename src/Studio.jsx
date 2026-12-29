@@ -209,7 +209,7 @@ export default function Studio({ route, projects, ContactForm, children }) {
   const tiles = [
     { title: 'LMI SHEPRD', locked: true, image: 'sheprd.svg', alt: 'SHEPRD logo', tags: ['Design Engineering', 'Design Operations'] },
     ...projects.map(project => project.href === '#/work/atis-command-directed-training'
-      ? { ...project, locked: false, tags: ['Design Strategy', 'Product Design', 'Design Engineering'] }
+      ? { ...project, tags: ['Design Strategy', 'Product Design', 'Design Engineering'] }
       : project),
   ];
   const current = work.find(item => link(item) === route);

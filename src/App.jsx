@@ -20,7 +20,6 @@ const projects = [
     image: 'atis-cdt.jpg',
     alt: 'U.S. Army logo',
     position: '51% 35%',
-    locked: true,
     tags: ['Design Strategy', 'AI Prototyping'],
     href: '#/work/atis-command-directed-training',
   },
@@ -683,65 +682,6 @@ function JanCaseStudy({ reduceMotion }) {
 }
 
 function AtisCdtCaseStudy({ reduceMotion }) {
-  const [isUnlocked, setIsUnlocked] = useState(
-    () => window.sessionStorage.getItem('atis-cdt-unlocked') === 'true',
-  );
-  const [password, setPassword] = useState('');
-  const [passwordError, setPasswordError] = useState('');
-
-  const handleUnlock = (event) => {
-    event.preventDefault();
-
-    if (password === 'ATIS26') {
-      window.sessionStorage.setItem('atis-cdt-unlocked', 'true');
-      setIsUnlocked(true);
-      setPasswordError('');
-      return;
-    }
-
-    setPasswordError('That password is not correct.');
-  };
-
-  if (!isUnlocked) {
-    return (
-      <motion.section
-        className="atis-password-gate"
-        initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-        aria-labelledby="atis-password-heading"
-      >
-        <LockKeyhole aria-hidden="true" size={28} strokeWidth={1.7} />
-        <p className="case-kicker">Protected case study</p>
-        <h1 id="atis-password-heading">Command Directed Training</h1>
-        <p>Enter the password to view this project.</p>
-        <form className="atis-password-form" onSubmit={handleUnlock}>
-          <label htmlFor="atis-password">Password</label>
-          <div className="atis-password-controls">
-            <input
-              id="atis-password"
-              type="password"
-              value={password}
-              onChange={(event) => {
-                setPassword(event.target.value);
-                setPasswordError('');
-              }}
-              autoComplete="current-password"
-              aria-describedby={passwordError ? 'atis-password-error' : undefined}
-              aria-invalid={Boolean(passwordError)}
-              autoFocus
-            />
-            <button type="submit">Unlock</button>
-          </div>
-          {passwordError && <p id="atis-password-error" role="alert">{passwordError}</p>}
-        </form>
-        <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Work
-        </a>
-      </motion.section>
-    );
-  }
-
   const personas = [
     { title: 'Commander', level: 'Division and above', src: 'persona-leader.png' },
     { title: 'Unit leader', level: 'Company, battery, troop', src: 'persona-soldier.png' },
