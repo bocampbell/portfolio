@@ -1,3 +1,5 @@
+import About from './About.jsx';
+import Studio from './Studio.jsx';
 import { useEffect, useState } from 'react';
 import { Menu } from '@base-ui/react/menu';
 import { useForm, ValidationError } from '@formspree/react';
@@ -14,7 +16,7 @@ const projectAsset = (fileName) => `${import.meta.env.BASE_URL}projects/${fileNa
 
 const projects = [
   {
-    title: 'ATIS CDT',
+    title: 'LMI Army Training Systems',
     image: 'atis-cdt.jpg',
     alt: 'U.S. Army logo',
     position: '51% 35%',
@@ -157,7 +159,7 @@ function FlexmlsCaseStudy({ reduceMotion }) {
     >
       <header className="case-hero flexmls-hero">
         <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Selected work
+          <ArrowLeft aria-hidden="true" size={18} /> Work
         </a>
         <p className="eyebrow">FBS Data Systems · Marketplace</p>
         <h1>Flexmls Spark App Store</h1>
@@ -269,7 +271,7 @@ function FlexmlsCaseStudy({ reduceMotion }) {
           The finished concept gave developers a manageable publishing workflow and agents a recognizable place to find, assess, and purchase tools built for their real estate platform.
         </p>
         <a className="text-link" href="#work">
-          Return to selected work <ArrowUpRight aria-hidden="true" size={18} />
+          Return to work <ArrowUpRight aria-hidden="true" size={18} />
         </a>
       </section>
     </motion.div>
@@ -286,7 +288,7 @@ function CjAffiliateCaseStudy({ reduceMotion }) {
     >
       <header className="case-hero cj-hero">
         <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Selected work
+          <ArrowLeft aria-hidden="true" size={18} /> Work
         </a>
         <p className="eyebrow">CJ Affiliate · Platform redesign</p>
         <h1>CJ Affiliate Account Manager</h1>
@@ -408,7 +410,7 @@ function CjAffiliateCaseStudy({ reduceMotion }) {
           The new account manager was released over a weekend without incident. The team replaced the entire interface at once, and the response from customers who relied on it every day was very positive.
         </p>
         <a className="text-link" href="#work">
-          Return to selected work <ArrowUpRight aria-hidden="true" size={18} />
+          Return to work <ArrowUpRight aria-hidden="true" size={18} />
         </a>
       </section>
     </motion.div>
@@ -425,7 +427,7 @@ function GehryCaseStudy({ reduceMotion }) {
     >
       <header className="case-hero gehry-hero">
         <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Selected work
+          <ArrowLeft aria-hidden="true" size={18} /> Work
         </a>
         <p className="eyebrow">Gehry Engineering · G-Team</p>
         <h1>Gehry Engineering</h1>
@@ -518,7 +520,7 @@ function GehryCaseStudy({ reduceMotion }) {
           G-Team translated dense building information into a collaborative workspace where engineers could coordinate data, files, and issues around architectural forms that conventional BIM tools struggled to support.
         </p>
         <a className="text-link" href="#work">
-          Return to selected work <ArrowUpRight aria-hidden="true" size={18} />
+          Return to work <ArrowUpRight aria-hidden="true" size={18} />
         </a>
       </section>
     </motion.div>
@@ -544,7 +546,7 @@ function JanCaseStudy({ reduceMotion }) {
     >
       <header className="case-hero jan-hero">
         <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Selected work
+          <ArrowLeft aria-hidden="true" size={18} /> Work
         </a>
         <p className="eyebrow">IBM + West Virginia University</p>
         <h1>Mobile Accommodation Tracker</h1>
@@ -673,7 +675,7 @@ function JanCaseStudy({ reduceMotion }) {
           The concept reorganized JAN’s extensive guidance around the accommodation task itself, giving employees and professionals a linear way to understand progress, manage information, and keep the request moving.
         </p>
         <a className="text-link" href="#work">
-          Return to selected work <ArrowUpRight aria-hidden="true" size={18} />
+          Return to work <ArrowUpRight aria-hidden="true" size={18} />
         </a>
       </section>
     </motion.div>
@@ -734,7 +736,7 @@ function AtisCdtCaseStudy({ reduceMotion }) {
           {passwordError && <p id="atis-password-error" role="alert">{passwordError}</p>}
         </form>
         <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Selected work
+          <ArrowLeft aria-hidden="true" size={18} /> Work
         </a>
       </motion.section>
     );
@@ -757,14 +759,14 @@ function AtisCdtCaseStudy({ reduceMotion }) {
 
   return (
     <motion.div
-      className="case-study"
+      className="case-study atis-study"
       initial={reduceMotion ? false : { opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.35 }}
     >
       <header className="case-hero atis-hero">
         <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Selected work
+          <ArrowLeft aria-hidden="true" size={18} /> Work
         </a>
         <p className="eyebrow">U.S. Army training systems</p>
         <h1>Command Directed Training</h1>
@@ -965,7 +967,7 @@ function AtisCdtCaseStudy({ reduceMotion }) {
           Prototype screens returned to Figma with flow arrows documenting behavior, while the exported VS Code project let the lead developer run and inspect interactions directly. Development was in progress as of July 21, 2026.
         </p>
         <a className="text-link" href="#work">
-          Return to selected work <ArrowUpRight aria-hidden="true" size={18} />
+          Return to work <ArrowUpRight aria-hidden="true" size={18} />
         </a>
       </section>
     </motion.div>
@@ -988,7 +990,7 @@ function ProcorePartnerCaseStudy({ reduceMotion }) {
     >
       <header className="case-hero procore-hero">
         <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Selected work
+          <ArrowLeft aria-hidden="true" size={18} /> Work
         </a>
         <p className="eyebrow">Procore Ecosystem</p>
         <h1>Partner Experience</h1>
@@ -1221,7 +1223,7 @@ function ProcorePartnerCaseStudy({ reduceMotion }) {
           Partners could now create an app entirely through forms instead of editing code and searching documentation. The release maintained parity with the legacy system and introduced a mutable app version, eliminating unnecessary version creation while moving the Developer Portal toward the North Star.
         </p>
         <a className="text-link" href="#work">
-          Return to selected work <ArrowUpRight aria-hidden="true" size={18} />
+          Return to work <ArrowUpRight aria-hidden="true" size={18} />
         </a>
       </section>
     </motion.div>
@@ -1279,7 +1281,7 @@ function AccessibleDesignThinkingCaseStudy({ reduceMotion }) {
     >
       <header className="case-hero design-thinking-hero">
         <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Selected work
+          <ArrowLeft aria-hidden="true" size={18} /> Work
         </a>
         <p className="eyebrow">IBM Accessibility + IBM Design Thinking</p>
         <h1>Accessible Design Thinking</h1>
@@ -1399,7 +1401,7 @@ function AccessibleDesignThinkingCaseStudy({ reduceMotion }) {
           The program reframed accessibility as a continuous product responsibility rather than a final compliance gate. Education established empathy, the framework supplied timely guidance, improved tools supported implementation, and advocacy carried the model beyond IBM.
         </p>
         <a className="text-link" href="#work">
-          Return to selected work <ArrowUpRight aria-hidden="true" size={18} />
+          Return to work <ArrowUpRight aria-hidden="true" size={18} />
         </a>
       </section>
     </motion.div>
@@ -1416,7 +1418,7 @@ function AccessibilityComplianceCaseStudy({ reduceMotion }) {
     >
       <header className="case-hero compliance-hero">
         <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Selected work
+          <ArrowLeft aria-hidden="true" size={18} /> Work
         </a>
         <p className="eyebrow">IBM Accessibility</p>
         <h1>Accessibility Compliance System</h1>
@@ -1489,11 +1491,11 @@ function AccessibilityComplianceCaseStudy({ reduceMotion }) {
       />
 
       <section className="case-section case-copy-grid" aria-labelledby="compliance-sketching-heading">
-        <p className="case-kicker">Sketching and wireframes</p>
+        <p className="case-kicker">Hand sketches</p>
         <div className="case-copy">
-          <h2 id="compliance-sketching-heading">Move freely on paper, then make the solution reviewable.</h2>
+          <h2 id="compliance-sketching-heading">Move freely on paper before interface details harden.</h2>
           <p>
-            With an architecture in place, I sketched by hand to explore solutions without the influence or constraints of digital tools. The strongest ideas became wireframes that the product team, stakeholders, and users could review together.
+            With an architecture in place, I sketched by hand to explore solutions without the influence or constraints of digital tools.
           </p>
         </div>
       </section>
@@ -1505,6 +1507,16 @@ function AccessibilityComplianceCaseStudy({ reduceMotion }) {
         caption="Hand sketches opened the solution space before interface details hardened."
         className="case-figure-wide compliance-sketches"
       />
+
+      <section className="case-section case-copy-grid" aria-labelledby="compliance-wireframes-heading">
+        <p className="case-kicker">Wireframes</p>
+        <div className="case-copy">
+          <h2 id="compliance-wireframes-heading">Make the strongest ideas reviewable.</h2>
+          <p>
+            I translated the strongest concepts into wireframes that the product team, stakeholders, and users could review together before the experience moved into a functional prototype.
+          </p>
+        </div>
+      </section>
 
       <div className="case-figure-pair compliance-wireframes">
         <CaseStudyFigure
@@ -1566,7 +1578,15 @@ function AccessibilityComplianceCaseStudy({ reduceMotion }) {
         study="accessibility-compliance"
         src="carbon-application.jpg"
         alt="Implemented IBM Accessibility Compliance System interface"
-        caption="The coded application used React and the IBM Carbon Design System."
+        caption="The coded test application used React and the IBM Carbon Design System."
+        className="case-figure-wide compliance-product"
+      />
+
+      <CaseStudyFigure
+        study="accessibility-compliance"
+        src="heuristic-review.png"
+        alt="Fully coded IBM Accessibility Compliance System records interface"
+        caption="The released React application included a Carbon-based records interface for finding, filtering, and creating accessibility records."
         className="case-figure-wide compliance-product"
       />
 
@@ -1579,14 +1599,6 @@ function AccessibilityComplianceCaseStudy({ reduceMotion }) {
           </p>
         </div>
       </section>
-
-      <CaseStudyFigure
-        study="accessibility-compliance"
-        src="heuristic-review.png"
-        alt="Annotated heuristic evaluation of the compliance interface"
-        caption="Annotated findings connected usability issues to proposed changes."
-        className="case-figure-wide compliance-artifact"
-      />
 
       <div className="case-figure-pair compliance-annotations">
         <CaseStudyFigure
@@ -1610,7 +1622,7 @@ function AccessibilityComplianceCaseStudy({ reduceMotion }) {
           Executive reviews remained difficult because confusing legacy features still surrounded the three redesigned areas. After three weeks, we changed course and committed to addressing the entire flow. We lost some time, but the evidence earned executive backing for a complete redesign rather than another partial fix.
         </p>
         <a className="text-link" href="#work">
-          Return to selected work <ArrowUpRight aria-hidden="true" size={18} />
+          Return to work <ArrowUpRight aria-hidden="true" size={18} />
         </a>
       </section>
     </motion.div>
@@ -1627,7 +1639,7 @@ function AccessibilityToolkitCaseStudy({ reduceMotion }) {
     >
       <header className="case-hero toolkit-hero">
         <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Selected work
+          <ArrowLeft aria-hidden="true" size={18} /> Work
         </a>
         <p className="eyebrow">IBM Accessibility</p>
         <h1>Accessibility Website and Toolkit</h1>
@@ -1767,7 +1779,7 @@ function AccessibilityToolkitCaseStudy({ reduceMotion }) {
           The IBM Accessibility website and toolkit launched for IBM's workforce and the public. Designers, developers, and product managers could now take on more accessibility work themselves, with less dependence on direct support from specialists.
         </p>
         <a className="text-link" href="#work">
-          Return to selected work <ArrowUpRight aria-hidden="true" size={18} />
+          Return to work <ArrowUpRight aria-hidden="true" size={18} />
         </a>
       </section>
     </motion.div>
@@ -1784,7 +1796,7 @@ function AgingInPlaceCaseStudy({ reduceMotion }) {
     >
       <header className="case-hero aging-hero">
         <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Selected work
+          <ArrowLeft aria-hidden="true" size={18} /> Work
         </a>
         <p className="eyebrow">IBM Accessibility + IBM Research</p>
         <h1>Aging in Place</h1>
@@ -1946,7 +1958,7 @@ function AgingInPlaceCaseStudy({ reduceMotion }) {
           The proof of concept was presented to executives for adoption but did not receive funding. The sensitivity of in-home monitoring data and strengthening data-storage laws made the model difficult to advance at the time.
         </p>
         <a className="text-link" href="#work">
-          Return to selected work <ArrowUpRight aria-hidden="true" size={18} />
+          Return to work <ArrowUpRight aria-hidden="true" size={18} />
         </a>
       </section>
     </motion.div>
@@ -1963,7 +1975,7 @@ function AdobeXdCaseStudy({ reduceMotion }) {
     >
       <header className="case-hero">
         <a className="back-link" href="#work">
-          <ArrowLeft aria-hidden="true" size={18} /> Selected work
+          <ArrowLeft aria-hidden="true" size={18} /> Work
         </a>
         <p className="eyebrow">IBM + Adobe XD · Proof of concept</p>
         <h1>Adobe XD Accessibility</h1>
@@ -2101,7 +2113,7 @@ function AdobeXdCaseStudy({ reduceMotion }) {
           Adobe’s accessibility team aligned with the idea, but the XD product managers believed annotation tools were sufficient. The concept did not ship, and the underlying challenge remains: many designers still lack an effective way to communicate accessible interaction behavior in their specifications.
         </p>
         <a className="text-link" href="#work">
-          Return to selected work <ArrowUpRight aria-hidden="true" size={18} />
+          Return to work <ArrowUpRight aria-hidden="true" size={18} />
         </a>
       </section>
     </motion.div>
@@ -2152,6 +2164,22 @@ function ContactForm() {
   );
 }
 
+const caseStudies = {
+  '#/work/adobe-xd-accessibility': AdobeXdCaseStudy,
+  '#/work/flexmls-spark': FlexmlsCaseStudy,
+  '#/work/cj-affiliate-account-manager': CjAffiliateCaseStudy,
+  '#/work/gehry-engineering': GehryCaseStudy,
+  '#/work/job-accommodation-network': JanCaseStudy,
+  '#/work/ibm-aging-in-place': AgingInPlaceCaseStudy,
+  '#/work/ibm-accessibility-toolkit': AccessibilityToolkitCaseStudy,
+  '#/work/ibm-accessibility-compliance-system': AccessibilityComplianceCaseStudy,
+  '#/work/ibm-accessible-design-thinking': AccessibleDesignThinkingCaseStudy,
+  '#/work/procore-partner-experience': ProcorePartnerCaseStudy,
+  '#/work/atis-command-directed-training': AtisCdtCaseStudy,
+};
+
+const classic = document.documentElement.hasAttribute('data-classic');
+
 function App() {
   const reduceMotion = useReducedMotion();
   const [route, setRoute] = useState(window.location.hash);
@@ -2176,17 +2204,12 @@ function App() {
     });
   }, [route]);
 
-  const isAdobeCaseStudy = route === '#/work/adobe-xd-accessibility';
-  const isFlexmlsCaseStudy = route === '#/work/flexmls-spark';
-  const isCjAffiliateCaseStudy = route === '#/work/cj-affiliate-account-manager';
-  const isGehryCaseStudy = route === '#/work/gehry-engineering';
-  const isJanCaseStudy = route === '#/work/job-accommodation-network';
-  const isAgingInPlaceCaseStudy = route === '#/work/ibm-aging-in-place';
-  const isAccessibilityToolkitCaseStudy = route === '#/work/ibm-accessibility-toolkit';
-  const isAccessibilityComplianceCaseStudy = route === '#/work/ibm-accessibility-compliance-system';
-  const isAccessibleDesignThinkingCaseStudy = route === '#/work/ibm-accessible-design-thinking';
-  const isProcorePartnerCaseStudy = route === '#/work/procore-partner-experience';
-  const isAtisCdtCaseStudy = route === '#/work/atis-command-directed-training';
+  const CaseStudy = caseStudies[route.replace(/\/full$/, '')];
+  const study = CaseStudy && <CaseStudy reduceMotion={reduceMotion} />;
+
+  if (!classic) {
+    return <Studio route={route} projects={projects} ContactForm={ContactForm}>{study}</Studio>;
+  }
 
   return (
     <div id="top" className="site-shell">
@@ -2194,29 +2217,7 @@ function App() {
       <Header />
 
       <main id="main">
-        {isAdobeCaseStudy ? (
-          <AdobeXdCaseStudy reduceMotion={reduceMotion} />
-        ) : isFlexmlsCaseStudy ? (
-          <FlexmlsCaseStudy reduceMotion={reduceMotion} />
-        ) : isCjAffiliateCaseStudy ? (
-          <CjAffiliateCaseStudy reduceMotion={reduceMotion} />
-        ) : isGehryCaseStudy ? (
-          <GehryCaseStudy reduceMotion={reduceMotion} />
-        ) : isJanCaseStudy ? (
-          <JanCaseStudy reduceMotion={reduceMotion} />
-        ) : isAgingInPlaceCaseStudy ? (
-          <AgingInPlaceCaseStudy reduceMotion={reduceMotion} />
-        ) : isAccessibilityToolkitCaseStudy ? (
-          <AccessibilityToolkitCaseStudy reduceMotion={reduceMotion} />
-        ) : isAccessibilityComplianceCaseStudy ? (
-          <AccessibilityComplianceCaseStudy reduceMotion={reduceMotion} />
-        ) : isAccessibleDesignThinkingCaseStudy ? (
-          <AccessibleDesignThinkingCaseStudy reduceMotion={reduceMotion} />
-        ) : isProcorePartnerCaseStudy ? (
-          <ProcorePartnerCaseStudy reduceMotion={reduceMotion} />
-        ) : isAtisCdtCaseStudy ? (
-          <AtisCdtCaseStudy reduceMotion={reduceMotion} />
-        ) : (
+        {study ?? (
           <>
         <motion.section
           className="intro"
@@ -2230,14 +2231,14 @@ function App() {
             I’m Bo Campbell, a product designer focused on useful, inclusive experiences and the systems that make them possible.
           </p>
           <a className="text-link" href="#work">
-            View selected work <ArrowDown aria-hidden="true" size={18} />
+            View work <ArrowDown aria-hidden="true" size={18} />
           </a>
         </motion.section>
 
         <section id="work" className="content-band" aria-labelledby="work-heading">
           <div className="section-heading">
             <p className="section-number">01</p>
-            <h2 id="work-heading">Selected work</h2>
+            <h2 id="work-heading">Work</h2>
           </div>
           <div className="project-grid" aria-label="Portfolio projects">
             {projects.map((project, index) => (
@@ -2327,107 +2328,7 @@ function App() {
           </div>
         </section>
 
-        <section id="about" className="content-band compact-band" aria-labelledby="about-heading">
-          <div className="section-heading">
-            <p className="section-number">02</p>
-            <h2 id="about-heading">About</h2>
-          </div>
-          <div className="about-layout">
-            <div className="about-portrait-wrap">
-              <img
-                className="about-portrait"
-                src={`${import.meta.env.BASE_URL}about/bo-campbell.jpg`}
-                alt="Bo Campbell"
-                width="200"
-                height="200"
-                loading="lazy"
-              />
-              <p>Bo Campbell, MS HCI</p>
-              <span>Santa Barbara, California</span>
-            </div>
-
-            <div className="about-copy">
-              <p className="case-kicker">Product designer · Researcher · Accessibility advocate</p>
-              <h3>I make complex systems easier for people to understand and use.</h3>
-              <p>
-                I’m a product design leader who works from research through delivery, specializing in complex workflows, inclusive products, and the organizational alignment needed to bring them to life. My experience spans enterprise platforms, marketplaces, developer tools, construction technology, real estate, and U.S. Army training systems.
-              </p>
-              <p>
-                I bring empathy and rigor to the work, but also diplomacy. The strongest outcomes happen when users, product, engineering, and leadership can see the same problem clearly enough to solve it together.
-              </p>
-
-              <div className="about-profile-grid">
-                <section className="about-profile-group" aria-labelledby="about-skills-heading">
-                  <div className="about-profile-heading">
-                    <span aria-hidden="true">01</span>
-                    <h4 id="about-skills-heading">Skills</h4>
-                  </div>
-                  <ul>
-                    <li>Design Leadership</li>
-                    <li>Design Strategy</li>
-                    <li>Design Mentoring</li>
-                    <li>User Research</li>
-                    <li>AI Prototyping</li>
-                    <li>Usability Testing</li>
-                    <li>Information Architecture</li>
-                    <li>Accessible Design</li>
-                    <li>Project Management</li>
-                  </ul>
-                </section>
-
-                <section className="about-profile-group" aria-labelledby="about-tools-heading">
-                  <div className="about-profile-heading">
-                    <span aria-hidden="true">02</span>
-                    <h4 id="about-tools-heading">Tools</h4>
-                  </div>
-                  <ul>
-                    <li>Figma, Figma Make, FigJam</li>
-                    <li>Codex, Claude</li>
-                    <li>Lucid, Miro, Mural</li>
-                    <li>Sketch</li>
-                    <li>Axure</li>
-                    <li>InVision</li>
-                    <li>Balsamiq</li>
-                    <li>Jira, GitLab</li>
-                    <li>Adobe Creative Cloud</li>
-                  </ul>
-                </section>
-
-                <section className="about-profile-group" aria-labelledby="about-experience-heading">
-                  <div className="about-profile-heading">
-                    <span aria-hidden="true">03</span>
-                    <h4 id="about-experience-heading">Experience</h4>
-                  </div>
-                  <ul>
-                    <li>Logistics Management Institute</li>
-                    <li>Procore Technologies</li>
-                    <li>IBM</li>
-                    <li>FBS Data Systems</li>
-                    <li>ProductPlan</li>
-                    <li>Gehry Technologies</li>
-                    <li>CJ Affiliate</li>
-                    <li>Santa Barbara Zoo</li>
-                    <li>Yardi Systems</li>
-                  </ul>
-                </section>
-              </div>
-
-              <div className="about-personal">
-                <p>
-                  Away from the screen, I’m usually outside: surfing, mountain or road biking, snowboarding, golfing, or watching live sports. A balanced life and time with the people I love keep the work grounded.
-                </p>
-                <a
-                  className="text-link"
-                  href="https://www.linkedin.com/in/bojcampbell"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  View LinkedIn <ArrowUpRight aria-hidden="true" size={18} />
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
+        <About />
 
         <section id="contact" className="content-band compact-band" aria-labelledby="contact-heading">
           <div className="section-heading">
