@@ -93,16 +93,25 @@ html:has(.studio) { background: #101112; color-scheme: dark; }
   padding-inline: 8%;
   background: #000;
 }
-.studio-thumbnail .project-lock {
+.tile-actions {
+  position: absolute;
+  display: grid;
+  gap: .4rem;
   top: 5%;
   right: 3%;
-  width: clamp(1.65rem, 2.6vw, 2.25rem);
+}
+.studio .tile-actions > * {
+  display: grid;
+  place-items: center;
+  width: clamp(2rem, 2.6vw, 2.25rem);
   height: auto;
   aspect-ratio: 1;
   border-radius: 50%;
   background: var(--color-canvas);
   color: var(--color-ink);
 }
+.studio .tile-actions a { color: var(--color-green); }
+.studio .tile-actions a:is(:hover, :focus-visible) { background: var(--color-green); color: var(--color-canvas); }
 .showcase a:is(:hover, :focus-visible) .studio-thumbnail { border-color: var(--color-green); }
 .showcase h3 svg { flex-shrink: 0; }
 .artwork { display: flex; justify-content: center; align-items: flex-start; padding: 6% 0; }

@@ -1,6 +1,6 @@
 import { StudioAbout } from './About.jsx';
 import { useState } from 'react';
-import { ArrowLeft, ArrowUpRight, LockKeyhole } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, ExternalLink, LockKeyhole } from 'lucide-react';
 import './studio.css';
 
 const work = [
@@ -207,7 +207,7 @@ const link = item => '#/work/' + item.slug;
 
 export default function Studio({ route, projects, ContactForm, children }) {
   const tiles = [
-    { title: 'LMI SHEPRD', locked: true, image: 'sheprd.svg', alt: 'SHEPRD logo', tags: ['Design Engineering', 'Design Operations'] },
+    { title: 'LMI SHEPRD', locked: true, publicUrl: 'https://www.lmisolutions.com/platforms/sheprd', image: 'sheprd.svg', alt: 'SHEPRD logo', tags: ['Design Engineering', 'Design Operations'] },
     ...projects.map(project => project.href === '#/work/atis-command-directed-training'
       ? { ...project, tags: ['Design Strategy', 'Product Design', 'Design Engineering'] }
       : project),
@@ -218,7 +218,7 @@ export default function Studio({ route, projects, ContactForm, children }) {
     <a className="skip-link" href="#main">Skip to content</a>
     <header>
       <a href="#top">Bo Campbell</a>
-      <nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact ↗</a></nav>
+      <nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
     </header>
     <main id="main">
       {current ? <article key={current.slug}>
@@ -252,7 +252,18 @@ export default function Studio({ route, projects, ContactForm, children }) {
                     <img src={import.meta.env.BASE_URL + 'projects/' + project.image}
                       alt={project.alt} loading="lazy" width="960" height="542"
                       style={{ objectPosition: project.position }} />
-                    {project.locked && <span className="project-lock"><LockKeyhole aria-label="Locked" size={18} /></span>}
+                    {project.locked && (
+                      <div className="tile-actions">
+                        <span><LockKeyhole aria-label="Locked" size={18} /></span>
+                        {project.publicUrl && (
+                          <a href={project.publicUrl} target="_blank" rel="noopener noreferrer"
+                            aria-label="Visit the public SHEPRD website (opens in a new tab)"
+                            title="Visit the public SHEPRD website">
+                            <ExternalLink aria-hidden="true" size={18} />
+                          </a>
+                        )}
+                      </div>
+                    )}
                   </div>
                   <h3>{project.title} {project.href && <ArrowUpRight aria-hidden />}</h3>
                   {project.tags && <p>{project.tags.join(' · ')}</p>}
